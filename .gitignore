@@ -1,0 +1,31 @@
+# Environment
+.env
+.env.*
+
+# Credentials and keys
+*.pem
+*.key
+credentials
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Terraform runtime files
+.terraform/
+*.tfstate
+*.tfstate.*
+
+# Python
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
